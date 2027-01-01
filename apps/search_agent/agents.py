@@ -40,12 +40,7 @@ Never use open_file, browse, or any other unavailable tool.
 agent = create_agent(
     model=llm,
     tools=[google_search],
-    system_prompt=SYSTEM_PROMPT,
-    checkpointer=InMemorySaver()
+    system_prompt=SYSTEM_PROMPT
 )
 
-result = agent.invoke(
-    {"messages": [{"role": "user", "content": "What is political party of current Prime Minister of Nepal?"}]},
-    config={"configurable": {"thread_id": "1"}}
-)
-print(result["messages"][-1].content)
+
