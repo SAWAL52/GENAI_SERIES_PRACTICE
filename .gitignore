@@ -10,3 +10,6 @@ __pycache__/
 # SQLite databases
 *.sqlite3
 *.db
+
+# IDE
+.vscode/
