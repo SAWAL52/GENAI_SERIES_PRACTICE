@@ -1,0 +1,15 @@
+{
+  "input": {
+    "messages": [
+      {
+        "content": "string",
+        "type": "human",
+        "name": "string",
+        "id": "string",
+        "additionalProp1": {}
+    }]
+},
+    "config":{},
+    "kwargs":{
+        "additionalProp1":{}
+    }}

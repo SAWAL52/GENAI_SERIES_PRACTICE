@@ -16,3 +16,5 @@ langchain-text-splitters
 langchain-huggingface
 langchain-chroma
 pydantic
+fastapi[standard]
+langserve
